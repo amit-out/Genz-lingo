@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  transition:  0.3s, color 0.3s;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  transition: 0.3s, color 0.3s;
+
+
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+              url("https://media.istockphoto.com/id/1152192908/photo/marble-purple-blue-black-neon-pattern-abstract-wavy-background-colorful-gradient-marbled.webp?a=1&b=1&s=612x612&w=0&k=20&c=ZSiUQlXTIT9C82q9ETK8HllHSeQNtu20IbSCf3U48gE=");
+
+  background-size: cover;       /* pura screen cover karega */
+  background-position: center;  /* center me focus */
+  background-attachment: fixed; /* scroll karne par bhi fixed */
+  color: white;         
+}
+h1 
+{
+    font-size: 150px;
+    font-family:'Segoe UI', Tahoma,  Verdana, sans-serif
+}
+p{
+    font-size: 30px;
+}
+
+body.light {
+  background: #ffffff;
+  color: #000000;
+}
+
+body.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+.toggle-btn {
+  position: absolute;
+  top: 20px;
+  right: 60px;
+  width: 60px;
+  height: 30px;
+}
+
+.toggle-btn input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 30px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 22px;
+  width: 22px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #4cafef;
+}
+
+input:checked + .slider:before {
+  transform: translateX(30px);
+}
+.next-btn {
+  display: inline-block;
+  margin-top: 50px;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.next-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.next-btn:active {
+  transform: scale(0.95);
+}
+body.light {
+  background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), 
+              url("https://media.istockphoto.com/id/1152192908/photo/marble-purple-blue-black-neon-pattern-abstract-wavy-background-colorful-gradient-marbled.webp?a=1&b=1&s=612x612&w=0&k=20&c=ZSiUQlXTIT9C82q9ETK8HllHSeQNtu20IbSCf3U48gE=");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #000;  /* light mode me black text */
+}
+
+body.dark {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+              url("https://media.istockphoto.com/id/1152192908/photo/marble-purple-blue-black-neon-pattern-abstract-wavy-background-colorful-gradient-marbled.webp?a=1&b=1&s=612x612&w=0&k=20&c=ZSiUQlXTIT9C82q9ETK8HllHSeQNtu20IbSCf3U48gE=");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;  /* dark mode me white text */
+}
